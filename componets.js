@@ -297,19 +297,11 @@ const components = {
       <div class="footer-container">
         <div class="footer-grid">
           <div class="footer-section">
-            <h4>Games</h4>
-            <ul>
-              <li><a href="https://stadiastudios.github.io/JetSurfers2/">Jet Surfers II</a></li>
-              <li><a href="https://stadiastudios.github.io/candyswap">CandySwap</a></li>
-            </ul>
-          </div>
-          <div class="footer-section">
             <h4>Applications</h4>
             <ul>
               <li><a href="https://stadiabeta.github.io/tool-panel/">Stadia Tool Panel</a></li>
               <li><a href="https://stadiastudios.github.io/passpro/">PassPro</a></li>
               <li><a href="https://stadiastudios.github.io/ourjourney/splash">Our Journey</a></li>
-              <li><a href="store/recorder-pro.html">RecorderPRO</a></li>
             </ul>
           </div>
           <div class="footer-section">

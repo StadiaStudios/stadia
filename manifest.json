@@ -1,11 +1,11 @@
 {
-  "name": "Grinderouz Leaders Workspace",
-  "short_name": "GLW",
+  "name": "Stadia",
+  "short_name": "StadiaStudios",
   "start_url": "index.html",
   "display": "standalone",
   "background_color": "#111",
   "theme_color": "#111",
-  "description": "Workspace and playbook for Grinderouz clan leaders, co-leaders, and elders.",
+  "description": "StadiaStudios Official Website/Web app.",
   "icons": [
     {
       "src": "assets/favicon.png",
